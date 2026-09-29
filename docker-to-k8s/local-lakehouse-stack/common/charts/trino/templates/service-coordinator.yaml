@@ -21,6 +21,7 @@ spec:
       {{- end }}
     {{- if .Values.server.config.https.enabled }}
     - port: {{ .Values.server.config.https.port }}
+      nodePort: {{ .Values.server.config.https.nodePort }}
       targetPort: https
       protocol: TCP
       name: https
